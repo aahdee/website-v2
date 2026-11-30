@@ -8,6 +8,47 @@
         "link": "/plotter"
       },
       {
+        "id": "figure-plots",
+        "name": "Figure Plots",
+        "imageLink": "./portfolioData/imgs/armero/a2.jpg",
+        "year": "2026",
+        "description": "**2026 Henry Armero Memorial**\n**Award Winner**\nAn interactive pen plotter exhibit.",
+        "long-description": "[**2026 Henry Armero Memorial Award Winner**](https://www.cmu.edu/interdisciplinary/academics/award.html)\n\nFigure Plots is an interactive exhibit that tracks body counters over time to be drawn by a pen plotter live. Each figure plot portrays the unique personalities of individuals and the special bonds between friends. Like a photobooth, it captures memories that people can look back on fondly.\n",
+        "video" : "https://www.youtube.com/watch?v=VNLp7tVjx7M",
+        "videoThumbnail": "./portfolioData/imgs/armero/thumbnail3.jpg",
+        "photos": [
+          {
+              "imageLink": "./portfolioData/imgs/armero/a1.jpg"
+          },
+          {
+              "imageLink": "./portfolioData/imgs/armero/a2.jpg"
+          },
+          {
+              "imageLink": "./portfolioData/imgs/armero/a3.jpg"
+          },
+          {
+              "imageLink": "./portfolioData/imgs/armero/a4.jpg"
+          },
+          {
+              "imageLink": "./portfolioData/imgs/armero/a5.jpg"
+          },
+          {
+              "imageLink": "./portfolioData/imgs/armero/a6.jpg",
+              "description" : "Paint pen on 4.5in x 6in ColorAid."
+
+
+          },
+          {
+              "imageLink": "./portfolioData/imgs/armero/a7.jpg"
+          },
+          {
+              "imageLink": "./portfolioData/imgs/armero/a8.jpg",
+              "description" : "Paint pens on 18in x 18in wood panel."
+          }
+        ]
+
+      },
+      {
         "name": "p5grid",
         "imageLink": "./portfolioData/imgs/p5gridexample.gif",
         "year": "2019 - Current",

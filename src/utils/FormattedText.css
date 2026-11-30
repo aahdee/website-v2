@@ -1,0 +1,11 @@
+/* Links written as [text](url) inside descriptions */
+.TextLink,
+.TextLink:visited{
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+.TextLink:hover,
+.TextLink:focus-visible{
+    color: #8093f1;
+}

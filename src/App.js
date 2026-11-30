@@ -8,6 +8,7 @@ import BackButton from "./utils/BackButton";
 import ClientWork from "./pages/ClientWork";
 import PlotterArt from "./pages/PlotterArt";
 import PlotterProject from "./pages/PlotterProject";
+import PortfolioProject from "./pages/PortfolioProject";
 
 // Shared wrapper for every page. <ScrollRestoration> scrolls to the top when
 // opening a new page, and restores the previous position when going back/forward.
@@ -27,9 +28,11 @@ const router = createHashRouter([
       { path: "/", element: <Home /> },
       { path: "/about", element: <AboutPage /> },
       { path: "/portfolio", element: <PortfolioPage /> },
+      { path: "/portfolio/:projectId", element: <PortfolioProject /> },
       { path: "/plotter", element: <PlotterArt /> },
       { path: "/plotter/:projectId", element: <PlotterProject /> },
       { path: "/client", element: <ClientWork /> },
+      
       { path: "/contact", element: <Contact /> },
     ],
   },
@@ -83,9 +86,11 @@ function Contact() {
       <p className="Title">Contact</p>
       
       
-      <div className="AllText">
+      <div className="AllText" style={{marginTop: '8rem'}}>
         <p className="Links">
           <a className="link" href="https://github.com/aahdee">Github</a>
+          <a className="link" href="https://www.instagram.com/albeit_angular/">Instagram</a>
+
         </p>
         <p className="Text">
           For inquiries, email me at albeit[dot]angular[at]gmail[dot]com

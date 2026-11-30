@@ -41,9 +41,22 @@
     background: #F4F4ED;
     cursor: default;
 }
+/* Video: as large as fits in 90% of the screen while staying 16:9 */
+.ImageViewerVideo{
+    display: block;
+    width: min(90vw, calc(90vh * 16 / 9));
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: solid 0.5rem #525252;
+    background: #000;
+}
+
 /* Leave room for the description so photo + text still fit on screen */
 .ImageViewerFigure:has(.ImageViewerDescription) .ImageViewerImg{
     max-height: 80vh;
+}
+.ImageViewerFigure:has(.ImageViewerDescription) .ImageViewerVideo{
+    width: min(90vw, calc(80vh * 16 / 9));
 }
 .ImageViewerDescription{
     margin-top: 1rem;

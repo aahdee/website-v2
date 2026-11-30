@@ -1,0 +1,118 @@
+/* Individual project pages (ProjectPage.js), shared by plotter and portfolio
+   projects. Scoped under .ProjectPage since CRA applies all CSS site-wide. */
+
+/* Box behind the year + description (background comes from .AllText) */
+.ProjectPage .ProjectInfo{
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 1rem;
+}
+.ProjectPage .ProjectYear{
+    font-size: 1rem;
+    color: #525252;
+}
+.ProjectPage .ProjectDescription{
+    font-size: 1.5rem;
+    color: #525252;
+    margin: 1rem 0 0;
+}
+.ProjectPage .ProjectLink,
+.ProjectPage .ProjectLink:visited{
+    display: inline-block;
+    margin-top: 1rem;
+    font-size: 1.5rem;
+    color: #525252;
+}
+.ProjectPage .ProjectLink:hover{
+    color: #8093f1;
+}
+
+/* YouTube video thumbnail: full width up to 60rem, always 16:9.
+   Clicking it plays the video in the viewer overlay. */
+.ProjectPage .ProjectVideo{
+    position: relative;
+    display: block;
+    width: 100%;
+    max-width: 60rem;
+    margin: 2rem auto 0;
+    padding: 0;
+    border: solid 0.5rem #525252;
+    background: #525252;
+    cursor: pointer;
+}
+.ProjectPage .ProjectVideoThumb{
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    /* hqdefault thumbnails are 4:3 with black bars; crop them to 16:9 */
+    object-fit: cover;
+}
+/* Play button: circle with a triangle, centred on the thumbnail */
+.ProjectPage .ProjectVideoPlay{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 5rem;
+    height: 5rem;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: #525252DD;
+    transition: background 0.15s;
+}
+.ProjectPage .ProjectVideoPlay::after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 55%;
+    transform: translate(-50%, -50%);
+    border-style: solid;
+    border-width: 1rem 0 1rem 1.7rem;
+    border-color: transparent transparent transparent #F4F4ED;
+}
+.ProjectPage .ProjectVideo:hover .ProjectVideoPlay,
+.ProjectPage .ProjectVideo:focus-visible .ProjectVideoPlay{
+    background: #8093f1;
+}
+.ProjectPage .ProjectVideo:focus-visible{
+    outline: 0.25rem solid #8093f1;
+    outline-offset: 0.25rem;
+}
+
+/* Photo gallery in rows of three */
+.ProjectPage .Gallery{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+    /* Each tile keeps its own height (no stretching to match a captioned
+       neighbour) and sits vertically centred in its row */
+    align-items: center;
+}
+.ProjectPage .GalleryItem{
+    margin: 0;
+    border: solid 0.5rem #525252;
+    background: #F4F4EDBB;
+}
+.ProjectPage .GalleryImg{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.ProjectPage .GalleryCaption{
+    font-size: 1.25rem;
+    color: #525252;
+    padding: 0.75rem;
+    border-top: solid 0.5rem #525252BB;
+}
+
+@media (max-width: 1000px){
+    .ProjectPage .Gallery{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 600px){
+    .ProjectPage .Gallery{
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

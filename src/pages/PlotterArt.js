@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import BackButton from "../utils/BackButton";
+import FormattedText from "../utils/FormattedText";
 import ImageViewer, { ZoomableImage } from "../utils/ImageViewer";
 import data from "./portfolioData/plotterData.json"
 import { fullImage, thumbImage } from "./imageSources"
@@ -39,7 +40,7 @@ function TileG(props){
             <div>
                 <div className="SWName">{info.name}</div>
                 <div className="SWYear">{info.year}</div>
-                <p className="SWDescription">{info.shortDescription}</p>
+                <p className="SWDescription"><FormattedText text={info.shortDescription}/></p>
                 {link && <Link className="SWLink" to={link}>View more</Link>}
             </div>
         </div>
@@ -66,7 +67,7 @@ function PlotterArt(){
         <div className="subpage PlotterPage">
             <Title/>
             <div className="AllText ProjectInfo">
-                {data["long-description"] && <p className="ProjectDescription">{data["long-description"]}</p>}
+                {data["long-description"] && <p className="ProjectDescription"><FormattedText text={data["long-description"]}/></p>}
             </div>
             <div className="List">
                 {renderLargeProj}

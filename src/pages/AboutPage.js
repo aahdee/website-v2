@@ -1,10 +1,13 @@
 import React from "react";
 import BackButton from "../utils/BackButton";
+import profileImage from "./profileImage/adavey-pic.jpg";
+import "./AboutPage.css";
 
 function AboutPage() {
     return (
-      <div className="subpage">
+      <div className="subpage AboutPage">
         <p className="Title">About</p>
+        <img className="ProfileImage" src={profileImage} alt="Aren Davey smiling, seated beside a vintage table lamp" />
         <div className="AllText">
           <p className="Text"> 
             Born in 1998 in the Bronx to Jamaican immigrants, Aren Davey has always had an affinity 

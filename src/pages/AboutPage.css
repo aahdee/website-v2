@@ -1,0 +1,9 @@
+/* Profile photo on the About page */
+.AboutPage .ProfileImage{
+    display: block;
+    width: 300px;
+    max-width: 75vw;
+    height: auto;
+    margin: 0 auto 2rem;
+    border: solid 0.5rem #525252;
+}

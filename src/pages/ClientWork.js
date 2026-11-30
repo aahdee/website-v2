@@ -12,7 +12,7 @@ function ClientWork(){
     return (
       <div className="subpage">
         <p className="Title">Client Work</p>
-        <div className="AllText">
+        <div className="AllText" style={{marginTop: '8rem'}}>
           <p className="Text"> 
             My password protected client portfolio is  <a className="link" style={{fontSize: '1em'}} href="https://aahdee.cargo.site">linked here</a>
 

@@ -1,13 +1,17 @@
 import React, { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
+import FormattedText from "./FormattedText";
 import "./ImageViewer.css"
 
 // Full-size image overlay. Closes on backdrop click, the × button, or Escape.
-// `image` is { src, alt, description? }.
+// `image` is { src, alt, description? } for a photo, or
+// { youTubeId, alt, description? } to play a YouTube video.
 function ImageViewer(props){
     const { image, onClose } = props
-    // High-res originals can take a moment; show a loading message until ready
-    const [loaded, setLoaded] = useState(false)
+    const isVideo = Boolean(image.youTubeId)
+    // High-res originals can take a moment; show a loading message until ready.
+    // (YouTube shows its own loading state, so videos start as "loaded".)
+    const [loaded, setLoaded] = useState(isVideo)
 
     useEffect(() => {
         const onKeyDown = (e) => {
@@ -47,15 +51,27 @@ function ImageViewer(props){
                 onClick={(e) => e.stopPropagation()}
                 hidden={!loaded}
             >
-                <img
-                    className="ImageViewerImg"
-                    src={image.src}
-                    alt={image.alt}
-                    onLoad={() => setLoaded(true)}
-                    onError={() => setLoaded(true)}
-                />
+                {isVideo ? (
+                    <iframe
+                        className="ImageViewerVideo"
+                        src={`https://www.youtube-nocookie.com/embed/${image.youTubeId}?autoplay=1&rel=0`}
+                        title={image.alt}
+                        frameBorder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerPolicy="strict-origin-when-cross-origin"
+                        allowFullScreen
+                    />
+                ) : (
+                    <img
+                        className="ImageViewerImg"
+                        src={image.src}
+                        alt={image.alt}
+                        onLoad={() => setLoaded(true)}
+                        onError={() => setLoaded(true)}
+                    />
+                )}
                 {image.description && (
-                    <figcaption className="ImageViewerDescription">{image.description}</figcaption>
+                    <figcaption className="ImageViewerDescription"><FormattedText text={image.description}/></figcaption>
                 )}
             </figure>
         </div>,

@@ -49,6 +49,27 @@
 
       },
       {
+        "id": "robo-fashion",
+        "name": "Humanoid Robot Fashion Challenge",
+        "imageLink": "./portfolioData/imgs/robo-fashion/r1.jpg",
+        "year": "2026",
+        "description": "**Grand Prize**\n",
+        "long-description": "[**Grand Prize**](https://www.cmu.edu/interdisciplinary/academics/award.html)\n\nWith fellow CMU student Angelica Bonilla and Kent State University students Augusten Lagrou and Olympia Yan, my team obtained first prize in Kent Stat Univeristy's inagural Humanoid Robot Fashion Challenge.\nMy contribution to this challenge was the robot's brooch and hatpin. For both accessories, I modeled, 3D printed, and wrote Arduino code to program LED lights. Each accessory is neatly soldered such that the wiring is invisible to passersby. The light patterns changes with the press of a button.\nThe robot's sweater was created from software that is behind the research paper [*Design, Fabrication, and Simulation of Structural Knits*](https://dl.acm.org/doi/10.1145/3828611.3845648). I am second author on that paper.",
+
+        "photos": [
+          {
+              "imageLink": "./portfolioData/imgs/robo-fashion/r1.jpg"
+          },
+          {
+              "imageLink": "./portfolioData/imgs/robo-fashion/r2.gif"
+          },
+          {
+              "imageLink": "./portfolioData/imgs/robo-fashion/r3.gif"
+          }
+        ]
+
+      },
+      {
         "name": "p5grid",
         "imageLink": "./portfolioData/imgs/p5gridexample.gif",
         "year": "2019 - Current",

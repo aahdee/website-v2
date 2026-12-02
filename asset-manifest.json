@@ -1,9 +1,11 @@
 {
   "files": {
     "main.css": "/static/css/main.a132097d.css",
-    "main.js": "/static/js/main.c5d836d5.js",
+    "main.js": "/static/js/main.59e999c5.js",
     "static/js/145.3132b26f.chunk.js": "/static/js/145.3132b26f.chunk.js",
     "static/js/277.97906869.chunk.js": "/static/js/277.97906869.chunk.js",
+    "static/media/r3.gif": "/static/media/r3.dbdceb7ad7a49aad5434.gif",
+    "static/media/r2.gif": "/static/media/r2.b940b0301f15b13a42cf.gif",
     "static/media/b6.png": "/static/media/b6.cbe482eaa982eeb4d8b9.png",
     "static/media/hitachi1.png": "/static/media/hitachi1.ebc09bdbcccb9ff9c6af.png",
     "static/media/b7.png": "/static/media/b7.0fd674cdfd9fe425ff18.png",
@@ -26,7 +28,6 @@
     "static/media/a1.jpg": "/static/media/a1.f7e78640beb0654500af.jpg",
     "static/media/a2.jpg": "/static/media/a2.7f8a52f2b892739dfa0c.jpg",
     "static/media/a8.jpg": "/static/media/a8.f27075bb1281e87084d4.jpg",
-    "static/media/Deeplocal_Technical_Challengedone.pdf": "/static/media/Deeplocal_Technical_Challengedone.d288bfef36b815b6fd92.pdf",
     "static/media/b10.jpg": "/static/media/b10.cd62ef64737e035c631d.jpg",
     "static/media/b8.jpg": "/static/media/b8.d7a4a5d470091448c058.jpg",
     "static/media/a3.jpg": "/static/media/a3.cc846ec5672b83020c11.jpg",
@@ -36,6 +37,7 @@
     "static/media/a7.jpg": "/static/media/a7.fa8251cda3f3b52dc510.jpg",
     "static/media/a4.jpg": "/static/media/a4.1dc08cfab18f6bbb6915.jpg",
     "static/media/a5.jpg": "/static/media/a5.ad9f45f5c5c3336de14f.jpg",
+    "static/media/r1.jpg": "/static/media/r1.3c6314b5c148c9c29fa8.jpg",
     "static/media/balconiescover.jpg": "/static/media/balconiescover.5e4e50c82400a71b43c0.jpg",
     "static/media/simweather.png": "/static/media/simweather.cc75d46eec1fe9054c06.png",
     "static/media/markerwaltz.png": "/static/media/markerwaltz.cea08c6e9f85ca1d563f.png",
@@ -51,6 +53,7 @@
     "static/media/hitachi3.thumb.webp": "/static/media/hitachi3.thumb.86fa8ecbd9975ebafe19.webp",
     "static/media/aghja.medium.otf": "/static/media/aghja.medium.035f5e535ed592ef2111.otf",
     "static/media/arbathouser.png": "/static/media/arbathouser.777afb8d01ddacb14182.png",
+    "static/media/r1.thumb.webp": "/static/media/r1.thumb.b0e266fba500060bd346.webp",
     "static/media/in_prog.thumb.webp": "/static/media/in_prog.thumb.536b551b447aec6ad218.webp",
     "static/media/b10.thumb.webp": "/static/media/b10.thumb.bcb8ca8a6ff109cfffbd.webp",
     "static/media/manualgan.png": "/static/media/manualgan.d3b4f5eee510856e81f2.png",
@@ -89,12 +92,12 @@
     "static/media/aahdeelogo.svg": "/static/media/aahdeelogo.3cea29a2d2e74fa3734614b72ec75d09.svg",
     "index.html": "/index.html",
     "main.a132097d.css.map": "/static/css/main.a132097d.css.map",
-    "main.c5d836d5.js.map": "/static/js/main.c5d836d5.js.map",
+    "main.59e999c5.js.map": "/static/js/main.59e999c5.js.map",
     "145.3132b26f.chunk.js.map": "/static/js/145.3132b26f.chunk.js.map",
     "277.97906869.chunk.js.map": "/static/js/277.97906869.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.a132097d.css",
-    "static/js/main.c5d836d5.js"
+    "static/js/main.59e999c5.js"
   ]
 }
